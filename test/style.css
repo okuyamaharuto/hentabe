@@ -1,0 +1,549 @@
+@charset "utf-8";
+/*
+Theme Name: hentabe
+Author:oku
+Description:変な食べ物の歴史用のテーマ
+Version:1.0
+*/
+
+
+
+
+/* ヘッダー */
+.site-name{
+  color: blue;
+  text-align: center;
+}
+
+body{
+  background-color: rgb(255, 255, 255);
+  padding:0;
+  margin:0;
+}
+
+.header-image{
+  width: 50%;
+  text-align: center;
+  border: none !important;
+}
+
+.header-container{
+  text-align: center;
+  background-color: rgb(236, 185, 17);
+  margin:0;
+  padding:50px 35px 35px 35px;
+}
+
+
+
+/* ブログ一覧ページ */
+
+.headline-blog{
+  background-color: rgb(255, 230, 148);
+  padding:30px;
+  margin-top: 20px;
+}
+
+.blog{
+  text-align:center;
+}
+
+.postlist{
+  display:flex;
+  flex-wrap:wrap;
+  gap:35px;
+  justify-content: center;
+  margin-top:40px;
+}
+
+.postlist-image{
+  width:190px;
+  height:123.5px;
+  text-align: center;
+  border:solid 3px rgb(0, 0, 0);
+}
+
+img{
+  border:solid 3px rgb(0, 0, 0);
+  margin-left:10px;
+}
+
+.wysiwyg-editor img{
+  max-width: 95%;
+}
+
+
+.postimage{
+  text-align: center;
+  margin-top: 13px;
+  
+}
+
+h1{
+  margin-left:10px;
+}
+
+.postimage:hover{
+  opacity: 0.6;
+  transition: all .3s;
+}
+
+.posttitle{
+  font-size: 18px;
+  text-align: center;
+  margin-bottom:4px;
+  margin-top:13px;
+  text-decoration: none;
+}
+
+.post-excerpt{
+  font-size:13px;
+  text-align: center;
+  margin:3px 15px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  height:60px;
+}
+
+.posttext{
+  text-align: center;
+
+}
+
+.readmore{
+  font-size:15px;
+  text-align: center;
+  color: rgb(246, 111, 0);
+  border-radius: 15px;
+  border:2px solid rgb(129, 69, 0);
+  background-color: rgb(255, 255, 255);
+  margin-top:5px;
+  padding:3px 20px;
+  font-weight: bold;
+  transition: all .3s; 
+}
+
+.readmore:hover {
+  color: #fff;
+  border:2px solid rgb(246, 111, 0);
+  background-color: rgb(246, 111, 0); 
+}
+
+.postcard{
+  width:260px;
+  height:328px;
+  background: url(images/realperfectbook.png) no-repeat;
+  object-fit: cover;
+}
+
+.postall{
+  position: relative;
+  left: -6px;
+}
+
+.perfectbook{
+  width:230px;
+  height:300px;
+  float:left;
+}
+
+
+
+
+.wp-block-heading{
+  background-color: rgb(255, 230, 148);
+  padding:18px 18px 18px 30px;
+  border-radius: 0 25px 0 0;
+}
+
+.attachment-post-thumbnail.size-post-thumbnail.wp-post-image{
+  height: auto;
+  width:95% !important;
+  text-align: center;
+}
+
+.singlemain{
+  margin-left: 80px;
+  margin-top:50px;
+  margin-right:20px;
+  width: 65%;
+}
+
+.wrapper{
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+}
+
+.honbun{
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.bigsize{
+  font-size: 25px;
+  line-height: 1.8;
+  margin-left:140px;
+}
+
+ul.category-list{
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding:0px;
+
+}
+
+.category-button{
+  font-size: 20px;
+}
+
+
+
+a:hover{
+  color: rgb(255, 94, 0);
+  transition: all .3s;
+}
+
+
+/* サイドバー */
+.side-free-content{
+  list-style: none;
+  margin-top: 5px;
+  border : 2px solid rgba(153, 132, 101, 0.571);
+  border-radius: 10px;
+  padding: 15px 15px;
+  /*background-color: rgba(255, 245, 190, 0.605); */
+  background-color: rgb(255, 255, 255);
+  margin-left:65px;
+}
+
+
+.postcard2{
+  width:230px;
+  height:85px;
+  border:1px solid rgb(159, 159, 159);
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.13);
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.605);
+  margin-bottom: 18px;
+  display:flex;
+}
+
+.postcard2:last-child{
+  width:230px;
+  height:85px;
+  border:1px solid rgb(159, 159, 159);
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.13);
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.605);
+  margin-bottom: 0;
+  display:flex;
+}
+
+.postcard2:hover{
+  opacity: 0.7;
+  transform: translateY(-3px);
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.side-posttitle{
+  font-size: 10px;
+  text-align: left;
+  margin-bottom:4px;
+  margin-top:8px;
+  margin-left:10px;
+  text-decoration: none;
+}
+
+.side-info{
+  text-align: center;
+  font-size: 18px;
+  margin-left: 65px;
+  margin-top:100px;
+  font-weight: bold;
+  background-color: rgb(255, 239, 188);
+  padding:10px;
+  border-radius: 0 25px 0 0;
+}
+
+.side-postimage{
+  text-align: left;
+  padding-top: 5px;
+}
+
+.side-postlist-image{
+  width:80px;
+  height:auto;
+  border:solid 3px rgb(0, 0, 0);
+  margin:8px;
+}
+
+.side-post-excerpt{
+  font-size:10px;
+  text-align: left;
+  margin:3px 10px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+
+.midashi-ol{
+  font-size: 14px;
+  margin-left:65px;
+  text-decoration: none;
+  border : 2px solid rgba(153, 132, 101, 0.571);
+  border-radius: 0 0 10px 10px;
+  padding-top:10px;
+  padding-bottom:10px;
+  margin-top:0px;
+}
+
+
+
+.midashi-li{
+  margin-bottom:10px;
+}
+
+.side-midashi{
+  text-align: center;
+  font-size: 18px;
+  margin-left: 65px;
+  margin-top:50px;
+  font-weight: bold;
+  background-color: rgb(255, 230, 148);
+  padding:10px;
+  margin-bottom:0px;
+}
+
+.side-midashi2{
+  text-align: center;
+  font-size: 18px;
+  margin-left: 65px;
+  margin-top:50px;
+
+  font-weight: bold;
+  background-color: rgb(255, 239, 188);
+  padding:10px;
+  margin-bottom:5px;
+  border-radius: 0 25px 0 0;
+}
+
+
+
+/* 投稿ページ */
+.wp-block-heading::first-letter{
+  font-size: 35px;
+  padding-right: 2px;
+  color: white;
+  text-shadow:
+    -2px -2px 0 #333,
+     2px -2px 0 #333,
+    -2px  2px 0 #333,
+     2px  2px 0 #333,
+    -2px  0px 0 #333,
+     2px  0px 0 #333,
+     0px -2px 0 #333,
+     0px  2px 0 #333;
+}
+
+
+.ore{
+  font-size: 12px;
+  line-height: 1.8;
+  color:rgb(0, 118, 191);
+  margin-top: 3px;
+}
+
+.wp-element-caption{
+  font-size: 12px;
+  text-align: right;
+  margin-right: 25px;
+}
+
+
+.toc{
+  background-color: rgb(249, 249, 249);
+  border-radius: 10px;
+  padding-top:5px;
+  padding-bottom:5px;
+  margin-top:10px;
+  margin-bottom:10px;
+  border: 2px solid rgba(153, 132, 101, 0.571);
+  width:95%;
+  margin-left: 10px;
+}
+
+.mokuzilink{
+  text-decoration: none;
+  color: black;
+}
+
+.mokuzilink:hover{
+  color: rgb(255, 94, 0);
+  transition: all .3s;
+}
+
+.toc-item{
+  margin-left:20px;
+
+}
+
+
+.mokuzimozi{
+  font-size: 20px;
+  text-align: center;
+  margin-top:3px;
+}
+
+.topbutton{
+    position: fixed;
+  bottom:40px;
+  right:20px;
+  background-color: rgb(255, 217, 94);
+  border:rgb(246, 160, 0) 2px solid;
+  border-radius: 50%;
+  width:50px;
+  height:50px;
+  text-align: center;
+  text-decoration: none;
+  color:#fff;
+  z-index: 100;
+  font-size:30px;
+  font-weight: bold;
+  box-shadow:  0 0px 15px rgba(0, 0, 0, 0.2);
+}
+
+.topbutton:hover{
+  background-color: rgb(246, 160, 0);
+  transition: all .3s;
+  text-decoration: none;
+  color:#fff;
+}
+
+.underline{
+  background: linear-gradient(transparent 60%, yellow 50%);
+}
+
+/* フッター */
+
+footer{
+  background-color: rgb(236, 185, 17);
+  padding:20px 0;
+  margin-top:90px;
+  width:100%;
+}
+
+
+.footer-text{
+  text-align: center;
+  color: white;
+margin-bottom: 20px;
+}
+
+.sns__twitter{
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  margin-right: 15px;
+}
+
+.sns__line{
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  margin-right: 15px;
+}
+
+.sns__facebook{
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  margin-right: 15px;
+}
+
+.sns__container{
+  text-align: center;
+  margin-left:25px;
+  margin-top:20px;
+  margin-bottom: 20px;
+}
+
+.sidebar-toc {
+  position: sticky;
+  top: 70px; /* ヘッダー分だけ余白を空ける */
+  z-index: 10;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+}
+
+.midashi-ol2{
+    font-size: 14px;
+  margin-left:65px;
+  text-decoration: none;
+  border : 2px solid rgba(153, 132, 101, 0.571);
+  padding-top:20px;
+  padding-bottom:10px;
+  padding-left: 35px;
+  margin-top:0px;
+  max-height: 200px;
+    overflow-y: auto;
+    border-radius: 5px;
+}
+
+/* カテゴリー */
+.category-nav {
+  margin-bottom: 30px;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+
+.category-list > li {
+  flex: 1 1 calc(25% - 18px); 
+  max-width: calc(25% - 18px);
+  box-sizing: border-box;
+}
+
+
+.category-button {
+  display: block;
+  padding: 14px 0;
+  text-align: center;
+  background: url('images/perfectsiori.png') no-repeat center/cover;
+  background-size: 95% 100%;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  transition: transform 0.2s;
+  margin-top: 25px;
+  height:auto;
+  padding-left: 30px;
+}
+
+.category-button:hover,
+.category-button.active {
+  transform: scale(1.05);
+  color: rgb(255, 94, 0);
+}
+
+
+
